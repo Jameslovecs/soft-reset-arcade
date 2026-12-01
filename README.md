@@ -63,7 +63,7 @@ Offline caching activates on public hosts. For localhost testing, register `./sw
 
 ### GitHub Pages
 
-The included [Pages workflow](.github/workflows/pages.yml) builds and deploys on pushes to `main`. In repository **Settings → Pages → Build and deployment**, choose **GitHub Actions**. Public repository Pages hosting is free. Forks should change the social metadata, repository links, and public URLs in `index.html`, `src/app.js`, and this README.
+The included [Pages workflow](.github/workflows/pages.yml) builds and deploys on pushes to `main`. Syntax and logic checks run before publishing. The separate [browser checks workflow](.github/workflows/browser-checks.yml) runs the complete desktop/mobile suite on pull requests or manual dispatch, so static publishing does not depend on downloading browser runtimes. In repository **Settings → Pages → Build and deployment**, choose **GitHub Actions**. Public repository Pages hosting is free. Forks should change the social metadata, repository links, and public URLs in `index.html`, `src/app.js`, and this README.
 
 ### Sites
 
