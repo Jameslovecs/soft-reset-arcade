@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#fbfcf9" />
+    <meta
+      name="description"
+      content="Your little corner of calm. Play 10 free, beautifully satisfying browser games. No ads, no signups, no rush. Just a soft reset."
+    />
+    <meta
+      property="og:title"
+      content="Soft Reset — A little play. A lighter day."
+    />
+    <meta
+      property="og:description"
+      content="Pop, pour, squish, and slow down. Ten free, satisfying games, right in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://soft-reset-arcade.jamesbonds520.chatgpt.site"
+    />
+    <meta
+      property="og:image"
+      content="https://soft-reset-arcade.jamesbonds520.chatgpt.site/social.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Soft Reset — A little play. A lighter day.</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Soft Reset home"
+        ><img src="./favicon.svg" width="34" height="34" alt="" /><span
+          >soft reset<span class="brand-period">.</span></span
+        ></a
+      >
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#games">The playroom</a
+        ><button class="nav-link" id="favorites-nav">
+          My favorites <span id="favorites-count">0</span>
+        </button>
+      </nav>
+      <button
+        class="sound-button"
+        id="sound-toggle"
+        aria-pressed="false"
+      ></button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer id="site-footer">
+      <a class="brand" href="#"
+        ><img src="./favicon.svg" width="27" height="27" alt="" /><span
+          >soft reset.</span
+        ></a
+      >
+      <p>A small break can be a good thing.</p>
+      <div>
+        <button class="text-button" id="about-button">About & privacy</button
+        ><a
+          href="https://github.com/Jameslovecs/soft-reset-arcade"
+          target="_blank"
+          rel="noopener"
+          >Made to be shared</a
+        >
+      </div>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="about-dialog">
+      <button class="dialog-close icon-button" aria-label="Close about dialog">
+        ×
+      </button>
+      <div class="eyebrow">A LITTLE ROOM TO UNWIND</div>
+      <h2>Play, without the pressure.</h2>
+      <p>
+        Soft Reset is a collection of ten original little games inspired by
+        familiar, satisfying ways to play. No timers to beat. No lives to lose.
+        Take the break you need.
+      </p>
+      <h3>Your space stays yours.</h3>
+      <p>
+        No account, ads, tracking pixels, or analytics. Favorites, sound
+        preferences, Water Sort progress, and Tile Garden progress are saved
+        only in this browser. Hosting providers may process standard request
+        logs. Clear your browser data to erase your saved progress.
+      </p>
+      <h3>Make yourself comfortable.</h3>
+      <p>
+        Sound starts off. Use the sound button to turn on gentle, synthesized
+        effects. We respect your device’s reduced-motion preference. Every game
+        has touch controls and a keyboard alternative, explained in its
+        playroom.
+      </p>
+      <p>
+        <a
+          href="https://github.com/Jameslovecs/soft-reset-arcade"
+          target="_blank"
+          rel="noopener"
+          >Explore the code & research on GitHub</a
+        >
+      </p>
+      <button class="button primary dialog-done">Back to the good stuff</button>
+    </dialog>
+    <noscript
+      ><div class="noscript">
+        Soft Reset needs JavaScript to run its games. Please enable it, then
+        refresh this page.
+      </div></noscript
+    >
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
